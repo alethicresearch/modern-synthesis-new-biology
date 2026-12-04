@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-20",
+  "updated": "2026-12-04",
   "schema_version": 1,
   "purpose": "Verified source overlays for roadmap records. This registry can add multiple well-labeled sources, correct source status, or annotate unresolved sourcing without erasing the research-side record.",
   "records": {
@@ -138,6 +138,24 @@
           "role": "application_level_use_examples",
           "verified_by": "official-agency-page",
           "checked_at": "2026-09-21"
+        },
+        {
+          "label": "Federal Register — Nonclinical Testing Terminology direct final rule (91 FR 59988)",
+          "short_label": "Direct final rule",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm",
+          "type": "direct_final_rule",
+          "role": "primary_document",
+          "verified_by": "official-federal-register",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "label": "Federal Register — companion proposed rule (91 FR 60036)",
+          "short_label": "Companion proposal",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19349.htm",
+          "type": "proposed_rule",
+          "role": "procedural_context",
+          "verified_by": "official-federal-register",
+          "checked_at": "2026-12-04"
         }
       ]
     },
@@ -152,9 +170,10 @@
           "type": "agency_announcement",
           "role": "primary",
           "verified_by": "official-agency-page",
-          "checked_at": "2026-09-22"
+          "checked_at": "2026-12-04"
         }
-      ]
+      ],
+      "source_note": "NIH updated the September 21 release on October 27, 2026, correcting the overall amount from more than $88 million to more than $84 million. Ten projects remain stated."
     },
     "2026-09-21-nih-animal-use-reporting-reviewers": {
       "source_status": "primary_source_verified",
@@ -167,7 +186,7 @@
           "type": "agency_notice",
           "role": "animal_use_reporting",
           "verified_by": "official-agency-page",
-          "checked_at": "2026-09-22"
+          "checked_at": "2026-12-04"
         },
         {
           "label": "NIH — Human-Based Reviewer Recruitment",
@@ -356,7 +375,7 @@
           "type": "international_regulator_statement",
           "role": "primary_document",
           "verified_by": "official-icmra-page",
-          "checked_at": "2026-10-01"
+          "checked_at": "2026-12-04"
         }
       ]
     },
@@ -371,7 +390,7 @@
           "type": "agency_announcement",
           "role": "primary_document",
           "verified_by": "official-doe-page",
-          "checked_at": "2026-10-19"
+          "checked_at": "2026-12-04"
         },
         {
           "label": "NIH — coordination of biological data under Bio Genesis",
@@ -389,7 +408,7 @@
           "type": "industry_announcement",
           "role": "funding_context",
           "verified_by": "official-biohub-page",
-          "checked_at": "2026-10-19"
+          "checked_at": "2026-12-04"
         }
       ],
       "merge_note": "The Biohub VBI industry commitment formerly appeared under 2026-10-07-vbi-industry-300m-predictive-biology; it was merged into this October 7 coordinated-initiative record to avoid double-counting."
@@ -405,7 +424,7 @@
           "type": "draft_test_guideline",
           "role": "primary_document",
           "verified_by": "official-oecd-page",
-          "checked_at": "2026-10-19"
+          "checked_at": "2026-12-04"
         }
       ]
     },
@@ -420,9 +439,10 @@
           "type": "regulator_operational_group",
           "role": "primary_document",
           "verified_by": "official-ema-page",
-          "checked_at": "2026-10-19"
+          "checked_at": "2026-12-04"
         }
-      ]
+      ],
+      "source_note": "EMA listed the Operational Expert Group on October 12; the current official page now links the mandate, objectives and rules of procedure first published November 10. The October establishment and subsequent mandate publication are distinct from a qualification decision."
     },
     "2026-10-16-oecd-biotransformation-givimp-reporting-draft": {
       "source_status": "primary_source_verified",
@@ -435,7 +455,7 @@
           "type": "draft_guidance",
           "role": "primary_document",
           "verified_by": "official-oecd-page",
-          "checked_at": "2026-10-19"
+          "checked_at": "2026-12-04"
         }
       ]
     },
@@ -472,6 +492,63 @@
         }
       ],
       "source_note": "July board resolution is verified institutional commitment to planning. NIH approval, funding, facility renaming, colony reduction, and any displacement remain prospective. February sanctuary conversion was negotiated but not adopted."
+    },
+    "2026-10-22-uk-nc3rs-regulatory-replacement-database": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://nc3rs.org.uk/3rs-resource-library/replacement-methods-and-approaches-potential-regulatory-applicability",
+      "sources": [
+        {
+          "label": "NC3Rs — Replacement methods and approaches with potential regulatory applicability",
+          "short_label": "NC3Rs database",
+          "url": "https://nc3rs.org.uk/3rs-resource-library/replacement-methods-and-approaches-potential-regulatory-applicability",
+          "type": "agency_database",
+          "role": "primary_document",
+          "verified_by": "official-nc3rs-page",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "label": "NC3Rs — October 22 database launch and consultation",
+          "short_label": "Consultation launch",
+          "url": "https://nc3rs.org.uk/news/supporting-use-replacement-approaches-regulatory-safety-assessment-delivering-governments",
+          "type": "institutional_announcement",
+          "role": "implementation_context",
+          "verified_by": "official-nc3rs-page",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "label": "UK strategy one-year report — initial baseline and consultation",
+          "short_label": "One-year report",
+          "url": "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy-one-year-on/replacing-animals-in-science-strategy-one-year-on-web-version",
+          "type": "government_report",
+          "role": "measurement_context",
+          "verified_by": "official-gov-uk-page",
+          "checked_at": "2026-12-04"
+        }
+      ]
+    },
+    "2026-11-27-uk-strategy-one-year-translational-hub": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy-one-year-on/replacing-animals-in-science-strategy-one-year-on-web-version",
+      "sources": [
+        {
+          "label": "UK government — Replacing animals in science strategy: one year on",
+          "short_label": "UK one-year report",
+          "url": "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy-one-year-on/replacing-animals-in-science-strategy-one-year-on-web-version",
+          "type": "government_report",
+          "role": "primary_document",
+          "verified_by": "official-gov-uk-page",
+          "checked_at": "2026-12-04"
+        },
+        {
+          "label": "UK government — November 27 opening of Cambridge hub and hosting arrangements",
+          "short_label": "UK hub opening",
+          "url": "https://www.gov.uk/government/news/mini-lab-grown-human-organs-to-boost-search-for-new-treatments-as-20m-cambridge-lab-opens",
+          "type": "agency_announcement",
+          "role": "infrastructure_delivery",
+          "verified_by": "official-gov-uk-page",
+          "checked_at": "2026-12-04"
+        }
+      ]
     }
   }
 }

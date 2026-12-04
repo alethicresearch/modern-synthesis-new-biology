@@ -1,5 +1,5 @@
 {
-  "updated": "2026-10-20",
+  "updated": "2026-12-04",
   "schema_version": 3,
   "events": [
     {
@@ -1671,8 +1671,8 @@
       "temporal_status": "observed",
       "institution": "FDA",
       "title": "FDA updates nonclinical-testing regulations and formalizes NAM-use transparency",
-      "summary": "FDA issued a direct final rule updating human drug and biologics regulations to replace animal-specific terminology with broader “nonclinical tests” and “nonclinical studies,” aligning implementing regulations with the statutory framework that permits scientifically appropriate non-animal methods. FDA states that the rule does not prohibit animal studies or change evidentiary standards. In parallel, FDA highlighted its new NAM Use Case Database, initially containing 25 selected examples from public review materials for approved drugs; inclusion is illustrative and does not constitute general qualification or prospective acceptance.",
-      "why_it_matters": "Moves the transition beyond statutory permission into implementing-regulation language and makes product-level NAM use more visible. It strengthens the manuscript’s Commitment → Qualification → Adoption framework while preserving the distinction between application-level use, reusable qualification, and routine displacement. The direct final rule remains subject to withdrawal if FDA receives significant adverse comments.",
+      "summary": "FDA issued a direct final rule updating human drug and biologics regulations to replace animal-specific terminology with broader “nonclinical tests” and “nonclinical studies,” aligning implementing regulations with the statutory framework that permits scientifically appropriate non-animal methods. FDA states that the rule does not prohibit animal studies or change evidentiary standards. In parallel, FDA highlighted its new NAM Use Case Database, initially containing 25 selected examples from public review materials for approved drugs; inclusion is illustrative and does not constitute general qualification or prospective acceptance. Published September 22 (91 FR 59988–60004; FDA-2026-N-5347); comments close December 7, 2026, and the scheduled effective date is February 4, 2027. FDA intends to confirm or withdraw the direct final rule within 30 days after comments close, depending on timely significant adverse comments. As checked December 4, the rule is not yet effective.",
+      "why_it_matters": "Moves the transition beyond statutory permission into implementing-regulation language and makes product-level NAM use more visible. It strengthens the manuscript’s Commitment → Qualification → Adoption framework while preserving the distinction between application-level use, reusable qualification, and routine displacement. The direct final rule remains subject to withdrawal if FDA receives significant adverse comments. The comment deadline and scheduled effective date are procedural milestones, not evidence that the amendments are in force.",
       "stage": [
         "commitment",
         "adoption",
@@ -1751,7 +1751,7 @@
       "temporal_status": "observed",
       "institution": "NIH / OLAW",
       "title": "NIH opens animal-use reporting RFI and publicly recruits human-based-science reviewers",
-      "summary": "OLAW opened an RFI on yearly public institutional reporting of all live vertebrate animals covered by PHS Policy, including USDA pain and distress categories. NIH also publicly launched recruitment of grant reviewers with expertise in human-based science through a dedicated REDCap portal.",
+      "summary": "OLAW opened an RFI on yearly public institutional reporting of all live vertebrate animals covered by PHS Policy, including USDA pain and distress categories. NIH also publicly launched recruitment of grant reviewers with expertise in human-based science through a dedicated REDCap portal. The RFI closes December 21, 2026, at 11:59 p.m. ET. It covers institutions with Domestic or Foreign Animal Welfare Assurances and contemplates cumulative annual counts by species and pain/distress category, with field investigations excluded and estimates permitted in selected instances. No new reporting requirement has been issued in the notice.",
       "why_it_matters": "Two manuscript milestones have moved into formal implementation activity: animal-use measurement is now an active federal policy-development question, and reviewer expertise is being publicly recruited. Neither success condition is yet complete: no annual reporting requirement or baseline has been adopted, and reviewer access/use is not yet quantified.",
       "stage": [
         "commitment",
@@ -1795,7 +1795,7 @@
       "temporal_status": "observed",
       "institution": "NIH",
       "title": "NIH expands human-based research infrastructure and launches Bio Genesis laboratory",
-      "summary": "NIH announced more than $88 million for 10 Biomedical Research Facilities projects supporting human-based science and plans for a Bio Genesis Autonomous Human Biology Laboratory within the NIH Clinical Center integrating standardized human organoids, robotics, AI, and advanced data systems in a closed-loop experimental platform.",
+      "summary": "NIH announced more than $84 million for 10 Biomedical Research Facilities projects supporting human-based science and plans for a Bio Genesis Autonomous Human Biology Laboratory within the NIH Clinical Center integrating standardized human organoids, robotics, AI, and advanced data systems in a closed-loop experimental platform. NIH corrected the overall funding figure on October 27, 2026; the ten-project count is unchanged.",
       "why_it_matters": "Materially expands physical and technical infrastructure for standardized, reproducible human biology. This is infrastructure for method development, reproducibility, and scale—not by itself regulatory qualification or demonstrated animal-study displacement.",
       "stage": [
         "commitment",
@@ -2246,7 +2246,7 @@
       "temporal_status": "observed",
       "institution": "U.S. Department of Energy / NIH / Biohub / industry partners",
       "title": "DOE, NIH, Biohub and industry partners commit to predictive-biology infrastructure",
-      "summary": "On October 7, DOE, NIH and Biohub announced a signed memorandum of understanding to coordinate open biological datasets, measurements and computational infrastructure for predictive models of human cellular responses. DOE described a commitment of more than $500 million over five years toward fundamental cell research and modeling. In the same initiative, Biohub separately reported a collective $300 million commitment from Google DeepMind, Isomorphic Labs and Meta, alongside its pre-existing $500 million Virtual Biology Initiative pledge. These are distinct reported commitments, not evidence of funds disbursed or models validated. No regulatory qualification, acceptance or measured animal-study displacement was announced.",
+      "summary": "On October 7, DOE, NIH and Biohub announced a signed memorandum of understanding to coordinate open biological datasets, measurements and computational infrastructure for predictive models of human cellular responses. DOE described a commitment of more than $500 million over five years toward fundamental cell research and modeling. In the same initiative, Biohub separately reported a collective $300 million commitment from Google DeepMind, Isomorphic Labs and Meta, alongside its pre-existing $500 million Virtual Biology Initiative pledge. Biohub further reports that NIH will coordinate datasets and resources developed through more than $500 million in prior federal investment. The stated $1.8 billion aggregate includes prior investment, previously announced funding, new commitments, data, computing and technology; it is not $1.8 billion in newly awarded money. These are distinct reported commitments, not evidence of funds disbursed or models validated. No regulatory qualification, acceptance or measured animal-study displacement was announced.",
       "why_it_matters": "A single coordinated initiative links federal research, philanthropic data-generation infrastructure and substantive industry investment, strengthening commitment to transferable predictive-biology models without demonstrating their validation or regulatory adoption.",
       "stage": [
         "commitment",
@@ -2316,7 +2316,7 @@
       "temporal_status": "emerging",
       "institution": "OECD Working Party of the National Coordinators of the Test Guidelines Programme",
       "title": "OECD consults on human-epidermis and in-silico skin-sensitisation defined approach",
-      "summary": "OECD published a first commenting round (open October 8–November 19, 2026) on a draft revision to Test Guideline 497. The proposed Reconstructed Human Epidermis-based Test Strategy (RTS) defined approach combines the EpiSensA method already described in OECD TG 442D with the OECD QSAR Toolbox automated workflow to classify skin-sensitisation hazard and potency under the UN GHS. This is a draft proposed addition to an existing guideline; the revised approach has not been adopted or internationally recognized through a final revised TG 497.",
+      "summary": "OECD published a first commenting round (open October 8–November 19, 2026) on a draft revision to Test Guideline 497. The proposed Reconstructed Human Epidermis-based Test Strategy (RTS) defined approach combines the EpiSensA method already described in OECD TG 442D with the OECD QSAR Toolbox automated workflow to classify skin-sensitisation hazard and potency under the UN GHS. This is a draft proposed addition to an existing guideline; the revised approach has not been adopted or internationally recognized through a final revised TG 497. The stated consultation period ended November 19, 2026. No final adopted revision was established in this focused source check as of December 4; retain emerging status.",
       "why_it_matters": "A formal OECD guideline-revision process demonstrates a possible route for joining human-tissue and computational evidence into reusable chemical-safety decision rules; the regulatory standardization outcome remains pending consultation.",
       "stage": [
         "qualification",
@@ -2363,7 +2363,7 @@
       "temporal_status": "observed",
       "institution": "European Medicines Agency (EMA)",
       "title": "EMA establishes NAM Operational Expert Group to assess regulatory use cases",
-      "summary": "EMA published its New Approach Methodologies Operational Expert Group (NAMs OEG) with a provisional mandate document first published October 6. The named expert group reports to EMA's 3Rs and Non-clinical Working Parties, reviews submitted NAM evidence, proposed contexts of use and potential regulatory applicability, and supports the previously launched voluntary data-submission pilot and planned aggregated lessons-learned report. Its establishment strengthens EMA review capacity but confers neither regulatory qualification nor binding method acceptance.",
+      "summary": "EMA published its New Approach Methodologies Operational Expert Group (NAMs OEG) with its mandate then provisional. The current EMA page links the expert-group mandate, objectives and rules of procedure first published November 10, 2026 (EMA/250207/2026). The named expert group reports to EMA's 3Rs and Non-clinical Working Parties, reviews submitted NAM evidence, proposed contexts of use and potential regulatory applicability, and supports the previously launched voluntary data-submission pilot and planned aggregated lessons-learned report. Its establishment strengthens EMA review capacity but confers neither regulatory qualification nor binding method acceptance.",
       "why_it_matters": "Converts the September voluntary NAM evidence-submission channel into named expert review infrastructure with cross-network learning; builds assessment capacity while leaving reusable qualification and demonstrable decisions outstanding.",
       "stage": [
         "qualification",
@@ -2414,7 +2414,7 @@
       "temporal_status": "emerging",
       "institution": "OECD Working Party of the National Coordinators of the Test Guidelines Programme",
       "title": "OECD opens draft biotransformation reporting guidance to consultation",
-      "summary": "OECD published a first commenting round (open October 15–November 24, 2026) on proposed Reporting Guidance for Biotransformation Systems as an addition to its Good In Vitro Method Practice (GIVIMP) guidance. Led by the Czech Republic, Sweden and the United Kingdom, the project proposes reporting recommendations and a checklist for biotransformation additions to in-vitro cell culture methods, with new and amended GIVIMP sections and annexes. The amendments remain a draft under review, not final OECD guidance or an accepted test method.",
+      "summary": "OECD published a first commenting round (open October 15–November 24, 2026) on proposed Reporting Guidance for Biotransformation Systems as an addition to its Good In Vitro Method Practice (GIVIMP) guidance. Led by the Czech Republic, Sweden and the United Kingdom, the project proposes reporting recommendations and a checklist for biotransformation additions to in-vitro cell culture methods, with new and amended GIVIMP sections and annexes. The amendments remain a draft under review, not final OECD guidance or an accepted test method. The stated consultation period ended November 24, 2026. No final adopted revision was established in this focused source check as of December 4; retain emerging status.",
       "why_it_matters": "Develops reporting and reproducibility infrastructure for metabolic competence in human-relevant in-vitro models, a constraint on cross-site evidence reuse; the public consultation is a process milestone, not validated multi-laboratory performance.",
       "stage": [
         "qualification",
@@ -2453,6 +2453,101 @@
         }
       ],
       "editorial_tier": "watchlist"
+    },
+    {
+      "id": "2026-10-22-uk-nc3rs-regulatory-replacement-database",
+      "date": "2026-10-22",
+      "display_date": "Oct 22, 2026",
+      "temporal_status": "observed",
+      "institution": "UK / National Centre for the Replacement, Refinement and Reduction of Animals in Research (NC3Rs)",
+      "title": "NC3Rs publishes initial database of replacement approaches with potential regulatory applicability",
+      "summary": "The NC3Rs published an initial database containing 54 methods and approaches considered scientifically valid for potential use in regulatory safety assessment, with public consultation ending January 22, 2027. The one-year strategy report treats the final baseline as subject to consultation. Inclusion is not universal regulatory acceptance, formal qualification, or documented displacement.",
+      "why_it_matters": "Creates a searchable resource for evidence and potential contexts of regulatory use, and a basis for identifying future validation priorities. The publication is observed; final list and use remain to be established.",
+      "stage": [
+        "qualification",
+        "review-infrastructure"
+      ],
+      "domain": [
+        "uk",
+        "regulatory-transparency",
+        "validation-infrastructure",
+        "nams"
+      ],
+      "materiality": "high",
+      "major_milestone": false,
+      "source_status": "primary_source_verified",
+      "source_url": "https://nc3rs.org.uk/3rs-resource-library/replacement-methods-and-approaches-potential-regulatory-applicability",
+      "manuscript_ref": "[113,115]",
+      "manuscript_impacts": [
+        {
+          "section": "I / III.D",
+          "claim": "Shared resources help make validation knowledge accessible",
+          "effect": "strengthens"
+        },
+        {
+          "section": "IX",
+          "claim": "Regulatory acceptance indicators require a defined baseline",
+          "effect": "strengthens"
+        },
+        {
+          "section": "Supplementary Table S1",
+          "claim": "Institutional developments through 2026",
+          "effect": "requires_update"
+        }
+      ],
+      "editorial_tier": "supporting"
+    },
+    {
+      "id": "2026-11-27-uk-strategy-one-year-translational-hub",
+      "date": "2026-11-27",
+      "display_date": "Nov 27, 2026",
+      "temporal_status": "observed",
+      "institution": "UK government / UK Research and Innovation (UKRI) / NC3Rs",
+      "title": "UK publishes first-year strategy progress and opens £20m Preclinical Translational Models Hub",
+      "summary": "The UK published a first-year report on its 26 Replacing Animals in Science Strategy commitments, including delayed deliverables and a key performance indicator scorecard spanning capacity, availability, acceptance and uptake. The £20 million Cambridge Preclinical Translational Models Hub opened on November 27. Hosting arrangements for UKCVAM and AMEC were confirmed with £30 million government backing; UKCVAM is planned to fully open in 2027. The scorecard records initial baselines and missing uptake denominators; these are not verified national animal-study displacement results.",
+      "why_it_matters": "Connects a dated national strategy to real infrastructure delivery and stage-specific measurement, including the recognition that aggregate animal use is affected by factors beyond replacement policy. Some deliverables are delayed, providing a direct example of commitment versus implementation.",
+      "stage": [
+        "commitment",
+        "research-infrastructure",
+        "validation-infrastructure",
+        "measurement"
+      ],
+      "domain": [
+        "uk",
+        "organoids",
+        "human-based-research",
+        "animal-use-baseline",
+        "measurement",
+        "regulatory-review"
+      ],
+      "materiality": "high",
+      "major_milestone": true,
+      "source_status": "primary_source_verified",
+      "source_url": "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy-one-year-on/replacing-animals-in-science-strategy-one-year-on-web-version",
+      "manuscript_ref": "[113,114]",
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "Institutional commitments increasingly develop into operational infrastructure",
+          "effect": "strengthens"
+        },
+        {
+          "section": "IX",
+          "claim": "Stage-specific measures should distinguish capacity, acceptance, actual use and displacement",
+          "effect": "strengthens"
+        },
+        {
+          "section": "Table 3",
+          "claim": "Implementation must be measured against observable milestones",
+          "effect": "qualifies"
+        },
+        {
+          "section": "Supplementary Table S1",
+          "claim": "Institutional developments through 2026",
+          "effect": "requires_update"
+        }
+      ],
+      "editorial_tier": "major"
     }
   ]
 }
