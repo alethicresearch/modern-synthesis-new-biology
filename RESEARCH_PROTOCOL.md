@@ -42,7 +42,7 @@ Exclude routine publicity, conference announcements without a substantive action
 
 ## Editorial visibility: major, supporting, watchlist
 
-- **Major**: a selective, readable sequence (target ~15–25 historical events) that carries the core Commitment → Qualification → Adoption argument. This is the public default, including in the detailed chronology.
+- **Major**: a selective, readable sequence (target ~15–30 historical events) that carries the core Commitment → Qualification → Adoption argument. This is the public default, including in the detailed chronology.
 - **Supporting**: source-grounded institutional, regulatory, industry, reproducibility or methodological evidence worth retaining without making the primary chronology dense.
 - **Watchlist**: a documented emerging process whose key outcome has not yet occurred—such as a consultation, draft standard, solicitation or prototype. Keep the completed act of opening a consultation distinct from future adoption or qualification. Prospective *recommendations and forecasts* remain in their separate dataset.
 

@@ -34,7 +34,7 @@ Each observed/foundation/emerging event should use:
 
 `stage` may contain supplemental process tags where useful, but at least one of the core stages should be used whenever the event can be classified as commitment, qualification, or adoption.
 
-`editorial_tier` controls three levels of **editorial visibility**, independently of scientific confidence or `materiality`: `major` for the curated transition narrative (target ~15–25 events), `supporting` for verified substantive details, and `watchlist` for recorded emerging processes awaiting consequential outcomes (e.g., draft standards, consultations or prototypes). Watchlist records can be verified observations of an incomplete process; their outcomes must not be described as achieved. Neither `watchlist` nor `supporting` makes a record a prospective milestone.
+`editorial_tier` controls three levels of **editorial visibility**, independently of scientific confidence or `materiality`: `major` for the curated transition narrative (target ~15–30 events), `supporting` for verified substantive details, and `watchlist` for recorded emerging processes awaiting consequential outcomes (e.g., draft standards, consultations or prototypes). Watchlist records can be verified observations of an incomplete process; their outcomes must not be described as achieved. Neither `watchlist` nor `supporting` makes a record a prospective milestone.
 
 `major_milestone` remains the backward-compatible boolean display flag and **must be true iff `editorial_tier` is `major`**. The public site defaults to major records and allows expansion to supporting and watchlist entries. The tiers affect display, not historical truth or evidentiary status. A high-materiality development need not be a major milestone.
 

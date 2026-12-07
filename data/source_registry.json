@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "schema_version": 1,
   "purpose": "Verified source overlays for roadmap records. This registry can add multiple well-labeled sources, correct source status, or annotate unresolved sourcing without erasing the research-side record.",
   "records": {
@@ -549,6 +549,261 @@
           "checked_at": "2026-12-04"
         }
       ]
+    },
+    "2025-09-25-pmda-quasidrug-nams": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.pmda.go.jp/english/review-services/regulatory-info/0005.html",
+      "sources": [
+        {
+          "label": "PMDA — Early Consideration documents (publication list)",
+          "short_label": "PMDA publication list",
+          "url": "https://www.pmda.go.jp/english/review-services/regulatory-info/0005.html",
+          "type": "regulator_document_index",
+          "role": "primary_document",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "PMDA — NAM resources and regulatory considerations",
+          "short_label": "PMDA NAMs",
+          "url": "https://www.pmda.go.jp/english/review-services/0022.html",
+          "type": "regulator_resource",
+          "role": "implementation_context",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    "2025-10-24-pmda-nonclinical-woe": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.pmda.go.jp/english/review-services/0022.html",
+      "sources": [
+        {
+          "label": "PMDA — NAM resources and October 2025 Early Considerations",
+          "short_label": "PMDA NAMs",
+          "url": "https://www.pmda.go.jp/english/review-services/0022.html",
+          "type": "regulator_document_index",
+          "role": "primary_document",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "PMDA — Early Consideration documents",
+          "short_label": "Early Consideration",
+          "url": "https://www.pmda.go.jp/english/review-services/regulatory-info/0005.html",
+          "type": "regulator_document_index",
+          "role": "publication_context",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "source_note": "The general WOE document and the NHP DART document are distinct; neither is a binding final guideline."
+    },
+    "2025-12-16-us-senate-fda-modernization-3": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s355es/html/BILLS-119s355es.htm",
+      "sources": [
+        {
+          "label": "US Congress — S. 355, Senate-passed text",
+          "short_label": "Senate bill",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119s355es/html/BILLS-119s355es.htm",
+          "type": "bill_text",
+          "role": "primary_document",
+          "verified_by": "official-government-text",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "House calendar, December 3, 2026 — Senate bills legislative history",
+          "short_label": "Legislative history",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-03/html/CCAL-119hcal-2026-12-03-pt13.htm",
+          "type": "legislative_history",
+          "role": "status",
+          "verified_by": "official-government-text",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "FDA — September 22, 2026 direct final rule",
+          "short_label": "FDA rule",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm",
+          "type": "agency_rule",
+          "role": "implementation_context",
+          "verified_by": "official-government-text",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "source_note": "Senate passed December 16; received in House December 17. Not enacted as of latest inspected legislative history, December 3, 2026."
+    },
+    "2026-07-20-us-house-fda-modernization-3": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2821eh/html/BILLS-119hr2821eh.htm",
+      "sources": [
+        {
+          "label": "US Congress — H.R. 2821, House-passed text",
+          "short_label": "House bill",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2821eh/html/BILLS-119hr2821eh.htm",
+          "type": "bill_text",
+          "role": "primary_document",
+          "verified_by": "official-government-text",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "House calendar, December 3, 2026 — House bills legislative history",
+          "short_label": "Legislative history",
+          "url": "https://www.govinfo.gov/content/pkg/CCAL-119hcal-2026-12-03/html/CCAL-119hcal-2026-12-03-pt9.htm",
+          "type": "legislative_history",
+          "role": "status",
+          "verified_by": "official-government-text",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "FDA — September 22, 2026 direct final rule",
+          "short_label": "FDA rule",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm",
+          "type": "agency_rule",
+          "role": "implementation_context",
+          "verified_by": "official-government-text",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "source_note": "House passed July 20; received in Senate July 21. Not enacted as of latest inspected legislative history, December 3, 2026."
+    },
+    "2026-09-29-china-cde-pioneer": {
+      "source_status": "secondary_source_only",
+      "canonical_source_url": "https://www.cnpharm.com/c/2026-09-29/1108107.shtml",
+      "sources": [
+        {
+          "label": "China Food and Drug Network — reproduced CDE Notice No. 46",
+          "short_label": "CDE notice (reproduced)",
+          "url": "https://www.cnpharm.com/c/2026-09-29/1108107.shtml",
+          "type": "reproduced_agency_notice",
+          "role": "primary_document_reproduction",
+          "verified_by": "reproduced-official-notice",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "Reproduced full PIONEER program text and annexes",
+          "short_label": "Full program (reproduced)",
+          "url": "https://www.sohu.com/a/1082459715_121123705",
+          "type": "reproduced_agency_program",
+          "role": "program_details",
+          "verified_by": "reproduced-program-text",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "China Food and Drug Network — reproduced July 7 CDE consultation notice",
+          "short_label": "July consultation",
+          "url": "https://cs.cnpharm.com/c/2026-07-07/1101865.shtml",
+          "type": "reproduced_agency_notice",
+          "role": "implementation_context",
+          "verified_by": "reproduced-official-notice",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "source_note": "Official CDE locator: https://www.cde.org.cn/main/news/viewInfoCommon/8b24b04aacebe3269470c30ac806a634; it returned no readable content when checked. Reproductions support notice publication and the applicant-specific reuse provision; verify direct official program documents when accessible."
+    },
+    "2026-10-08-australia-tga-nams-position": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.tga.gov.au/products/regulations-all-products/new-approach-methodologies-nams-therapeutic-goods-regulation",
+      "sources": [
+        {
+          "label": "TGA — New Approach Methodologies in therapeutic goods regulation, updated October 8, 2026",
+          "short_label": "TGA regulatory position",
+          "url": "https://www.tga.gov.au/products/regulations-all-products/new-approach-methodologies-nams-therapeutic-goods-regulation",
+          "type": "agency_position",
+          "role": "primary_document",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    "2026-01-22-epa-2035": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.epa.gov/newsreleases/icymi-administrator-zeldin-gets-epa-back-track-eliminate-animal-testing-after-biden",
+      "sources": [
+        {
+          "label": "EPA — January 26 account of January 22 recommitment",
+          "short_label": "EPA January announcement",
+          "url": "https://www.epa.gov/newsreleases/icymi-administrator-zeldin-gets-epa-back-track-eliminate-animal-testing-after-biden",
+          "type": "agency_announcement",
+          "role": "primary_document",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "EPA — August 27 implementation update and scope of 2035 target",
+          "short_label": "EPA August update",
+          "url": "https://www.epa.gov/newsreleases/epa-announces-two-major-scientific-advancements-further-eliminate-animal-testing-raise",
+          "type": "agency_announcement",
+          "role": "implementation_context",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "source_note": "The 2035 goal concerns EPA mammalian study requests and funding, including third parties; not an achieved phase-out."
+    },
+    "2025-11-11-uk-replacing-animals": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy",
+      "sources": [
+        {
+          "label": "UK Government — Replacing animals in science strategy, November 11, 2025",
+          "short_label": "UK strategy",
+          "url": "https://www.gov.uk/government/publications/replacing-animals-in-science-strategy",
+          "type": "government_strategy",
+          "role": "primary_document",
+          "verified_by": "official-government-page",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "MHRA — Approach to medicines using non-animal methods",
+          "short_label": "MHRA guidance",
+          "url": "https://www.gov.uk/guidance/mhra-approach-to-medicines-using-non-animal-methods",
+          "type": "regulator_guidance",
+          "role": "implementation_context",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    "2026-03-25-mhra-nonanimal-medicines-approach": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.gov.uk/guidance/mhra-approach-to-medicines-using-non-animal-methods",
+      "sources": [
+        {
+          "label": "MHRA — Approach to medicines using non-animal methods, March 25, 2026",
+          "short_label": "MHRA guidance",
+          "url": "https://www.gov.uk/guidance/mhra-approach-to-medicines-using-non-animal-methods",
+          "type": "regulator_guidance",
+          "role": "primary_document",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        }
+      ]
+    },
+    "2026-09-01-ema-nam-vds-pilot": {
+      "source_status": "primary_source_verified",
+      "canonical_source_url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/ethical-use-animals-medicine-testing/regulatory-acceptance-new-approach-methodologies-nams-reduce-animal-use-testing/new-approach-methodologies-replace-reduce-animal-testing-voluntary-data-submission-pilot",
+      "sources": [
+        {
+          "label": "EMA — Voluntary data submission pilot",
+          "short_label": "EMA pilot",
+          "url": "https://www.ema.europa.eu/en/human-regulatory-overview/research-development/ethical-use-animals-medicine-testing/regulatory-acceptance-new-approach-methodologies-nams-reduce-animal-use-testing/new-approach-methodologies-replace-reduce-animal-testing-voluntary-data-submission-pilot",
+          "type": "regulator_pilot",
+          "role": "primary_document",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "label": "EMA newsletter — launch date September 1 and nonbinding feedback",
+          "short_label": "EMA launch confirmation",
+          "url": "https://ec.europa.eu/newsroom/ema/items/956129/en",
+          "type": "agency_announcement",
+          "role": "implementation_context",
+          "verified_by": "official-agency-page",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "source_note": "Pilot feedback is informal and nonbinding; submission is not formal qualification."
     }
   }
 }

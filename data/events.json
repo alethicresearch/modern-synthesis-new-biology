@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-07",
   "schema_version": 3,
   "events": [
     {
@@ -312,6 +312,38 @@
       "editorial_tier": "supporting"
     },
     {
+      "id": "2025-09-25-pmda-quasidrug-nams",
+      "date": "2025-09-25",
+      "display_date": "Sep 25, 2025",
+      "institution": "Japan / Pharmaceuticals and Medical Devices Agency (PMDA)",
+      "title": "PMDA outlines NAM development for quasi-drug applications",
+      "summary": "PMDA issues a nonbinding Early Consideration document setting out its approach to developing and using non-animal methods for nonclinical studies supporting Japanese quasi-drug applications, in cooperation with relevant stakeholders. The document reflects current scientific thinking, not blanket acceptance of a method.",
+      "why_it_matters": "Extends the documented Japanese transition to a defined regulatory product category and emphasizes cooperation in the development of alternatives.",
+      "stage": [
+        "commitment"
+      ],
+      "domain": [
+        "japan",
+        "quasi-drugs",
+        "nams",
+        "regulatory-review"
+      ],
+      "materiality": "medium",
+      "source_url": "https://www.pmda.go.jp/english/review-services/regulatory-info/0005.html",
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "Regulatory developments extend beyond the United States",
+          "effect": "strengthens"
+        }
+      ],
+      "temporal_status": "observed",
+      "major_milestone": false,
+      "source_status": "primary_source_verified",
+      "manuscript_ref": null,
+      "editorial_tier": "supporting"
+    },
+    {
       "id": "2025-09-30-complement-r2p-launch",
       "date": "2025-09-30",
       "display_date": "Sep 30, 2025",
@@ -375,6 +407,45 @@
         }
       ],
       "editorial_tier": "supporting"
+    },
+    {
+      "id": "2025-10-24-pmda-nonclinical-woe",
+      "date": "2025-10-24",
+      "display_date": "Oct 24, 2025",
+      "institution": "Japan / Pharmaceuticals and Medical Devices Agency (PMDA)",
+      "title": "PMDA publishes early considerations on weight-of-evidence nonclinical safety evaluation",
+      "summary": "PMDA publishes Thoughts on the Use of Weight of Evidence Approach in Nonclinical Safety Evaluation, designated Early Consideration. A separate document issued the same day addresses nonhuman-primate developmental and reproductive toxicity for biopharmaceuticals and is recorded independently. These documents are nonbinding current thinking, not a final guideline or a universal qualification decision.",
+      "why_it_matters": "Provides a broad Japanese regulatory framework for discussion of nonclinical evidence and complements product- and endpoint-specific approaches to reducing animal use.",
+      "stage": [
+        "commitment",
+        "review-infrastructure"
+      ],
+      "domain": [
+        "japan",
+        "nonclinical-safety",
+        "weight-of-evidence",
+        "nams",
+        "regulatory-review"
+      ],
+      "materiality": "high",
+      "source_url": "https://www.pmda.go.jp/english/review-services/0022.html",
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "The transition has international regulatory support",
+          "effect": "strengthens"
+        },
+        {
+          "section": "II.B",
+          "claim": "Evidence packages should address the intended decision",
+          "effect": "strengthens"
+        }
+      ],
+      "temporal_status": "observed",
+      "major_milestone": true,
+      "source_status": "primary_source_verified",
+      "manuscript_ref": null,
+      "editorial_tier": "major"
     },
     {
       "id": "2025-11-11-uk-replacing-animals",
@@ -471,13 +542,50 @@
       "editorial_tier": "major"
     },
     {
+      "id": "2025-12-16-us-senate-fda-modernization-3",
+      "date": "2025-12-16",
+      "display_date": "Dec 16, 2025",
+      "institution": "US Congress / Senate",
+      "title": "US Senate passes FDA Modernization Act 3.0 (S. 355)",
+      "summary": "The Senate passes an amended S. 355 on December 16, 2025; it is received in the House on December 17. If enacted, the bill would require an interim final rule within one year to align specified FDA regulations with the 2022 statutory changes concerning nonclinical testing. The December 3, 2026 legislative history shows no enactment of S. 355; House passage of the companion bill is a separate event.",
+      "why_it_matters": "Demonstrates legislative commitment to implementing the 2022 statutory changes but does not itself impose new regulatory requirements. Distinguish passage in one chamber from enactment and from FDA's independently issued September 2026 rule.",
+      "stage": [
+        "commitment"
+      ],
+      "domain": [
+        "us",
+        "legislation",
+        "drug-development",
+        "regulatory-review"
+      ],
+      "materiality": "high",
+      "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s355es/html/BILLS-119s355es.htm",
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "Legislative support for implementing the 2022 changes",
+          "effect": "strengthens"
+        },
+        {
+          "section": "Supplementary material",
+          "claim": "Distinguish chamber passage from enactment",
+          "effect": "clarifies"
+        }
+      ],
+      "temporal_status": "observed",
+      "major_milestone": false,
+      "source_status": "primary_source_verified",
+      "manuscript_ref": "US Congress, 2025",
+      "editorial_tier": "supporting"
+    },
+    {
       "id": "2026-01-22-epa-2035",
       "date": "2026-01-22",
       "display_date": "Jan 22, 2026",
       "temporal_status": "observed",
       "institution": "EPA",
       "title": "EPA recommits to eliminating mammalian testing by 2035",
-      "summary": "EPA formally recommits to the goal of eliminating mammalian testing by 2035 and outlines a strategy centered on identifying usable NAMs, reviewing regulatory flexibility and encouraging waivers and alternative methods.",
+      "summary": "On January 22, 2026, EPA reaffirmed the agency goal of phasing out remaining mammalian study requests and funding by 2035, including studies performed by third parties. Its strategy includes identifying available NAMs, reviewing guidance and regulations for flexibility, and encouraging use of alternatives and waivers. This is an agency commitment, not achieved displacement or a blanket ban on mammalian studies.",
       "why_it_matters": "Restores a dated agency-wide endpoint against which later implementation and displacement can be measured.",
       "stage": [
         "commitment"
@@ -491,7 +599,7 @@
       "major_milestone": false,
       "source_status": "primary_source_verified",
       "manuscript_ref": null,
-      "source_url": "https://www.epa.gov/newsreleases/administrator-zeldin-gets-epa-back-track-eliminate-animal-testing-after-biden-admin",
+      "source_url": "https://www.epa.gov/newsreleases/icymi-administrator-zeldin-gets-epa-back-track-eliminate-animal-testing-after-biden",
       "manuscript_impacts": [
         {
           "section": "II",
@@ -1040,6 +1148,43 @@
           "effect": "supports"
         }
       ],
+      "editorial_tier": "supporting"
+    },
+    {
+      "id": "2026-07-20-us-house-fda-modernization-3",
+      "date": "2026-07-20",
+      "display_date": "Jul 20, 2026",
+      "institution": "US Congress / House of Representatives",
+      "title": "US House passes FDA Modernization Act 3.0 (H.R. 2821)",
+      "summary": "The House passes H.R. 2821 on July 20, 2026; it is received in the Senate on July 21. Like S. 355, it would require an interim final rule within one year of enactment to update regulatory terminology and definitions in line with the 2022 law. The December 3, 2026 legislative history shows no enactment of H.R. 2821. Separate chamber passages do not establish passage of the same bill by both chambers or enactment.",
+      "why_it_matters": "Shows support in both chambers for regulatory alignment, while preserving the distinction between congressional action and legally operative requirements.",
+      "stage": [
+        "commitment"
+      ],
+      "domain": [
+        "us",
+        "legislation",
+        "drug-development",
+        "regulatory-review"
+      ],
+      "materiality": "high",
+      "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2821eh/html/BILLS-119hr2821eh.htm",
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "Legislative support for implementing the 2022 changes",
+          "effect": "strengthens"
+        },
+        {
+          "section": "Supplementary material",
+          "claim": "Distinguish chamber passage from enactment",
+          "effect": "clarifies"
+        }
+      ],
+      "temporal_status": "observed",
+      "major_milestone": false,
+      "source_status": "primary_source_verified",
+      "manuscript_ref": "US Congress, 2026",
       "editorial_tier": "supporting"
     },
     {
@@ -2085,6 +2230,52 @@
       "editorial_tier": "supporting"
     },
     {
+      "id": "2026-09-29-china-cde-pioneer",
+      "date": "2026-09-29",
+      "display_date": "Sep 29, 2026",
+      "institution": "China / National Medical Products Administration (NMPA) / Center for Drug Evaluation (CDE)",
+      "title": "China launches PIONEER pilot for research, validation and regulatory use of NAMs",
+      "summary": "CDE publishes Notice No. 46 (signed September 28 and published September 29), launching a voluntary pilot for organoids, organ chips and other NAMs in nonclinical drug development and evaluation. Reproduced program text describes two routes: use of NAM evidence in a particular drug program with early regulatory dialogue, and validation of methods for a defined context of use. For the latter, a method meeting the agreed validation requirements may be reused by the applicant for that context in later drug programs without repeating validation. The pilot is not itself a qualification of a named method or proof of displacement.",
+      "why_it_matters": "Adds an international example of infrastructure for context-specific, reusable evaluation, directly relevant to cumulative qualification. The official CDE page could be identified but not read directly; the program notice and full text are available through reproductions, so direct primary verification remains pending.",
+      "stage": [
+        "commitment",
+        "qualification",
+        "review-infrastructure"
+      ],
+      "domain": [
+        "china",
+        "organoids",
+        "mps",
+        "nams",
+        "regulatory-review",
+        "validation-infrastructure"
+      ],
+      "materiality": "high",
+      "source_url": "https://www.cnpharm.com/c/2026-09-29/1108107.shtml",
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "The institutional transition extends internationally",
+          "effect": "strengthens"
+        },
+        {
+          "section": "III.B",
+          "claim": "Context-specific method validation can be reused by the applicant",
+          "effect": "strengthens"
+        },
+        {
+          "section": "V",
+          "claim": "Pilot launch does not establish realized reuse or animal displacement",
+          "effect": "qualifies"
+        }
+      ],
+      "temporal_status": "observed",
+      "major_milestone": true,
+      "source_status": "secondary_source_only",
+      "manuscript_ref": null,
+      "editorial_tier": "major"
+    },
+    {
       "id": "2026-09-30-arpa-h-surpass",
       "date": "2026-09-30",
       "display_date": "Sep 30, 2026",
@@ -2307,6 +2498,50 @@
       "merged_from_event_ids": [
         "2026-10-07-vbi-industry-300m-predictive-biology"
       ],
+      "editorial_tier": "major"
+    },
+    {
+      "id": "2026-10-08-australia-tga-nams-position",
+      "date": "2026-10-08",
+      "display_date": "Oct 8, 2026",
+      "institution": "Australia / Therapeutic Goods Administration (TGA)",
+      "title": "Australia publishes regulatory position on new approach methodologies",
+      "summary": "TGA publishes its position supporting scientifically justified NAMs fit for their intended regulatory purpose. It describes consideration of non-animal data within a weight-of-evidence assessment of therapeutic goods, the importance of biological relevance, technical performance and residual uncertainty, and early engagement for novel NAMs used in clinical trial or market-authorisation applications. The position allows continued parallel animal studies where uncertainty remains and does not qualify a specific method.",
+      "why_it_matters": "Documents another national regulator's explicit context-of-use and evidence-package approach, including the challenge of parallel studies during transition.",
+      "stage": [
+        "commitment",
+        "review-infrastructure"
+      ],
+      "domain": [
+        "australia",
+        "therapeutic-goods",
+        "nams",
+        "regulatory-review",
+        "weight-of-evidence"
+      ],
+      "materiality": "high",
+      "source_url": "https://www.tga.gov.au/products/regulations-all-products/new-approach-methodologies-nams-therapeutic-goods-regulation",
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "The institutional transition extends internationally",
+          "effect": "strengthens"
+        },
+        {
+          "section": "II.B",
+          "claim": "Decision-level adequacy depends on the intended use and total evidence",
+          "effect": "strengthens"
+        },
+        {
+          "section": "III.B",
+          "claim": "Remaining uncertainty may sustain parallel studies",
+          "effect": "qualifies"
+        }
+      ],
+      "temporal_status": "observed",
+      "major_milestone": true,
+      "source_status": "primary_source_verified",
+      "manuscript_ref": null,
       "editorial_tier": "major"
     },
     {

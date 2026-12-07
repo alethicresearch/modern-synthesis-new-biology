@@ -49,7 +49,7 @@ jobs:
             if (e.major_milestone !== (e.editorial_tier === 'major')) throw Error('Mismatched major flag: '+e.id);
             counts[e.editorial_tier]++;
           }
-          if (counts.major > 25 || counts.major < 15) throw Error('Curated major tier must contain 15–25 events');
+          if (counts.major > 30 || counts.major < 15) throw Error('Curated major tier must contain 15–30 events');
           if (!html.includes('id="detail-tier"') || !html.includes('id="tier-summary"')) throw Error('Missing tier controls');
           if (!js.includes('function tierVisible(r)') || !js.includes("detailTier:'major'")) throw Error('Missing default major-only filter');
           console.log('Roadmap tier UI wired:', counts);
