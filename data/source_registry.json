@@ -119,8 +119,17 @@
     },
     "2026-09-21-fda-nonclinical-rule-nam-database": {
       "source_status": "primary_source_verified",
-      "canonical_source_url": "https://www.fda.gov/news-events/press-announcements/fda-updates-regulations-advance-innovative-alternatives-animal-testing",
+      "canonical_source_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm",
       "sources": [
+        {
+          "label": "Federal Register — Nonclinical Testing Terminology direct final rule (91 FR 59988)",
+          "short_label": "Direct final rule",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm",
+          "type": "direct_final_rule",
+          "role": "primary_document",
+          "verified_by": "official-federal-register",
+          "checked_at": "2026-12-07"
+        },
         {
           "label": "FDA announcement · regulatory update and NAM use-case database",
           "short_label": "FDA announcement",
@@ -140,15 +149,6 @@
           "checked_at": "2026-09-21"
         },
         {
-          "label": "Federal Register — Nonclinical Testing Terminology direct final rule (91 FR 59988)",
-          "short_label": "Direct final rule",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm",
-          "type": "direct_final_rule",
-          "role": "primary_document",
-          "verified_by": "official-federal-register",
-          "checked_at": "2026-12-04"
-        },
-        {
           "label": "Federal Register — companion proposed rule (91 FR 60036)",
           "short_label": "Companion proposal",
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19349.htm",
@@ -157,7 +157,8 @@
           "verified_by": "official-federal-register",
           "checked_at": "2026-12-04"
         }
-      ]
+      ],
+      "source_note": "The agency announcement occurred September 21; this chronology uses the September 22 Federal Register publication date for the existing combined record. The stable event ID is retained. The direct final rule is scheduled to take effect February 4, 2027, subject to the outcome of the comment period."
     },
     "2026-09-21-nih-human-based-infrastructure": {
       "source_status": "primary_source_verified",
@@ -186,7 +187,7 @@
           "type": "agency_notice",
           "role": "animal_use_reporting",
           "verified_by": "official-agency-page",
-          "checked_at": "2026-12-04"
+          "checked_at": "2026-12-07"
         },
         {
           "label": "NIH — Human-Based Reviewer Recruitment",
@@ -206,7 +207,8 @@
           "verified_by": "official-agency-page",
           "checked_at": "2026-09-22"
         }
-      ]
+      ],
+      "source_note": "The official notice was checked December 7. It concerns annual cumulative counts under PHS Policy at assured domestic and foreign institutions, by species and USDA pain/distress category, excluding field investigations; some estimates may be permitted. No requirement is established by the RFI."
     },
     "2026-09-21-hhs-reducing-animal-testing-tracker": {
       "source_status": "primary_source_verified",

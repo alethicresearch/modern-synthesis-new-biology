@@ -1810,61 +1810,6 @@
       "editorial_tier": "supporting"
     },
     {
-      "id": "2026-09-21-fda-nonclinical-rule-nam-database",
-      "date": "2026-09-21",
-      "display_date": "Sep 21, 2026",
-      "temporal_status": "observed",
-      "institution": "FDA",
-      "title": "FDA updates nonclinical-testing regulations and formalizes NAM-use transparency",
-      "summary": "FDA issued a direct final rule updating human drug and biologics regulations to replace animal-specific terminology with broader “nonclinical tests” and “nonclinical studies,” aligning implementing regulations with the statutory framework that permits scientifically appropriate non-animal methods. FDA states that the rule does not prohibit animal studies or change evidentiary standards. In parallel, FDA highlighted its new NAM Use Case Database, initially containing 25 selected examples from public review materials for approved drugs; inclusion is illustrative and does not constitute general qualification or prospective acceptance. Published September 22 (91 FR 59988–60004; FDA-2026-N-5347); comments close December 7, 2026, and the scheduled effective date is February 4, 2027. FDA intends to confirm or withdraw the direct final rule within 30 days after comments close, depending on timely significant adverse comments. As checked December 4, the rule is not yet effective.",
-      "why_it_matters": "Moves the transition beyond statutory permission into implementing-regulation language and makes product-level NAM use more visible. It strengthens the manuscript’s Commitment → Qualification → Adoption framework while preserving the distinction between application-level use, reusable qualification, and routine displacement. The direct final rule remains subject to withdrawal if FDA receives significant adverse comments. The comment deadline and scheduled effective date are procedural milestones, not evidence that the amendments are in force.",
-      "stage": [
-        "commitment",
-        "adoption",
-        "review-infrastructure"
-      ],
-      "domain": [
-        "nams",
-        "drug-development",
-        "regulatory-implementation",
-        "regulatory-transparency",
-        "animal-reduction"
-      ],
-      "materiality": "high",
-      "major_milestone": true,
-      "source_status": "primary_source_verified",
-      "source_url": "https://www.fda.gov/news-events/press-announcements/fda-updates-regulations-advance-innovative-alternatives-animal-testing",
-      "manuscript_ref": null,
-      "manuscript_impacts": [
-        {
-          "section": "II",
-          "claim": "The U.S. transition has moved from statutory permission into conforming FDA implementing regulations",
-          "effect": "requires_update"
-        },
-        {
-          "section": "III/VI",
-          "claim": "Public regulatory learning and reviewer infrastructure can make NAM evidence more legible and reusable",
-          "effect": "strengthens"
-        },
-        {
-          "section": "VII",
-          "claim": "Permission is not adoption: qualification and context-specific evidentiary acceptance remain necessary after legal and regulatory barriers are removed",
-          "effect": "strengthens"
-        },
-        {
-          "section": "Table 1 / Supplementary Table S1",
-          "claim": "Selected institutional milestones, 2022–2026",
-          "effect": "requires_update"
-        },
-        {
-          "section": "Table 3 / adoption transparency",
-          "claim": "Application-level NAM use should become publicly measurable without being conflated with animal-study displacement",
-          "effect": "material progress; target remains in progress"
-        }
-      ],
-      "editorial_tier": "major"
-    },
-    {
       "id": "2026-09-21-hhs-reducing-animal-testing-tracker",
       "date": "2026-09-21",
       "display_date": "Sep 21, 2026",
@@ -1895,13 +1840,13 @@
       "display_date": "Sep 21, 2026",
       "temporal_status": "observed",
       "institution": "NIH / OLAW",
-      "title": "NIH opens animal-use reporting RFI and publicly recruits human-based-science reviewers",
+      "title": "NIH seeks input on annual public reporting of live vertebrate animal numbers and recruits specialist reviewers",
       "summary": "OLAW opened an RFI on yearly public institutional reporting of all live vertebrate animals covered by PHS Policy, including USDA pain and distress categories. NIH also publicly launched recruitment of grant reviewers with expertise in human-based science through a dedicated REDCap portal. The RFI closes December 21, 2026, at 11:59 p.m. ET. It covers institutions with Domestic or Foreign Animal Welfare Assurances and contemplates cumulative annual counts by species and pain/distress category, with field investigations excluded and estimates permitted in selected instances. No new reporting requirement has been issued in the notice.",
-      "why_it_matters": "Two manuscript milestones have moved into formal implementation activity: animal-use measurement is now an active federal policy-development question, and reviewer expertise is being publicly recruited. Neither success condition is yet complete: no annual reporting requirement or baseline has been adopted, and reviewer access/use is not yet quantified.",
+      "why_it_matters": "The RFI could enable more comprehensive measurement of animal use, including PHS Policy species outside the Animal Welfare Act reporting system. It is an observed consultation, not a new reporting requirement or an achieved baseline. Public recruitment of human-based-science reviewers is a distinct associated institutional action; actual reviewer access and use remain to be measured.",
       "stage": [
         "commitment",
-        "adoption",
-        "review-infrastructure"
+        "review-infrastructure",
+        "measurement"
       ],
       "domain": [
         "animal-use-baseline",
@@ -1910,28 +1855,28 @@
         "measurement"
       ],
       "materiality": "high",
-      "major_milestone": false,
+      "major_milestone": true,
       "source_status": "primary_source_verified",
       "source_url": "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-27-001.html",
       "manuscript_ref": null,
       "manuscript_impacts": [
         {
-          "section": "Table 3 / Animal-use baseline",
-          "claim": "Publish domain-specific baseline use for NIH-funded research and update annually",
-          "effect": "formal policy development underway; endpoint not achieved"
-        },
-        {
-          "section": "Table 3 / Reviewer expertise",
-          "claim": "Report access to human-based-method expertise in study sections and review teams",
-          "effect": "public recruitment underway; measurable access/use remains outstanding"
-        },
-        {
-          "section": "III.B / VII",
-          "claim": "Reviewer expertise is a managed component of qualification and adoption infrastructure",
+          "section": "V",
+          "claim": "Comprehensive reporting is needed to assess longitudinal animal use; attribution to human-based methods requires decision-level information",
           "effect": "strengthens"
+        },
+        {
+          "section": "III.A",
+          "claim": "Specialist reviewer recruitment supports institutional capacity",
+          "effect": "strengthens"
+        },
+        {
+          "section": "Figure 2",
+          "claim": "Selected institutional milestones, 2022–2026",
+          "effect": "requires_update"
         }
       ],
-      "editorial_tier": "supporting"
+      "editorial_tier": "major"
     },
     {
       "id": "2026-09-21-nih-human-based-infrastructure",
@@ -1973,6 +1918,56 @@
           "section": "Supplementary Table S1",
           "claim": "Selected institutional milestones, 2022–2026",
           "effect": "requires_update"
+        }
+      ],
+      "editorial_tier": "major"
+    },
+    {
+      "id": "2026-09-21-fda-nonclinical-rule-nam-database",
+      "date": "2026-09-22",
+      "display_date": "Sep 22, 2026",
+      "temporal_status": "observed",
+      "institution": "FDA",
+      "title": "FDA publishes direct final rule on nonclinical testing terminology; makes NAM-use examples public",
+      "summary": "FDA announced its regulatory update and NAM use-case database on September 21, 2026. On September 22, it published a direct final rule updating specified human drug and biologics safety and reporting provisions to use nonclinical testing terminology, aligning them with statutory changes enacted in 2022. The rule does not prohibit animal studies or introduce new requirements. In parallel, the database provides selected public examples of NAM use in approved-drug reviews; it is not general qualification or prospective acceptance. The rule was published at 91 FR 59988–60004 (FDA-2026-N-5347); comments close December 7, 2026, and the scheduled effective date is February 4, 2027. FDA intends to confirm or withdraw the direct final rule within 30 days after the comment period depending on whether it receives significant adverse comments. As of December 7, the rule is not yet effective.",
+      "why_it_matters": "Moves the transition beyond statutory permission into implementing-regulation language and makes product-level NAM use more visible. It strengthens the manuscript’s Commitment → Qualification → Adoption framework while preserving the distinction between application-level use, reusable qualification, and routine displacement. The direct final rule remains subject to withdrawal if FDA receives significant adverse comments. The comment deadline and scheduled effective date are procedural milestones, not evidence that the amendments are in force.",
+      "stage": [
+        "commitment",
+        "adoption",
+        "review-infrastructure"
+      ],
+      "domain": [
+        "nams",
+        "drug-development",
+        "regulatory-implementation",
+        "regulatory-transparency",
+        "animal-reduction"
+      ],
+      "materiality": "high",
+      "major_milestone": true,
+      "source_status": "primary_source_verified",
+      "source_url": "https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19350.htm",
+      "manuscript_ref": null,
+      "manuscript_impacts": [
+        {
+          "section": "I",
+          "claim": "Specified implementing regulations are being aligned with the 2022 statutory changes",
+          "effect": "strengthens"
+        },
+        {
+          "section": "II.B / III.D",
+          "claim": "Public use cases make selected product-specific regulatory judgments accessible",
+          "effect": "strengthens"
+        },
+        {
+          "section": "Figure 2",
+          "claim": "Distinguish publication of a direct final rule from its effective date",
+          "effect": "clarifies"
+        },
+        {
+          "section": "V",
+          "claim": "Regulatory use examples are not measures of realized displacement",
+          "effect": "strengthens"
         }
       ],
       "editorial_tier": "major"
