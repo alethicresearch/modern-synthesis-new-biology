@@ -1,6 +1,6 @@
 # Modern Synthesis — New Biology
 
-A living, source-linked roadmap for the transition to human-based biomedicine and a research companion to *From Commitment to Adoption: The Path Ahead for New Biology*.
+A living, source-linked roadmap for the transition away from reliance on animal methods and toward evidence grounded in human biology. The resource, *From Commitment to Adoption: A Roadmap for Human-Based Biomedicine*, is a research companion to the manuscript *Accelerating the transition to human-based biomedicine*.
 
 ## What this repository does
 
@@ -25,7 +25,7 @@ The roadmap also distinguishes **foundations**, **observed events**, **emerging 
 
 `data/prospective.json` stores forward-looking targets. Each prospective milestone can specify a target date, type (`forecast`, `recommendation`, or `catalytic_proposal`), actors, observable success criteria, dependencies, current status, and links to related observed events.
 
-See `EVENT_SCHEMA.md` for the complete field definitions.
+The source registry overlays the provenance of individual records. Separate datasets provide named regulatory adoption cases (`named_regulatory_adoption.json`), regulatory contexts (`regulatory_contexts.json`), displacement metrics (`displacement_metrics.json`), species-relevance comparators (`species_relevance_comparators.json`), and surrogate-toxicology cases (`surrogate_toxicology_cases.json`). Candidate records remain separately identified until their verification criteria are satisfied. See `EVENT_SCHEMA.md` for the core field definitions.
 
 ## Research rules
 
@@ -46,13 +46,10 @@ The expansion is organized in rounds:
 
 ## Paper integration
 
-`PAPER_INTEGRATION.md` describes how the living corpus can feed the manuscript. The intended structure is:
+`PAPER_INTEGRATION.md` describes the relationship between the manuscript and this companion resource. The manuscript presents the commitment–qualification–adoption framework and testable hypotheses, using selected milestones in Figure 1A, the major-event chronology in Supplementary Figure S1, and a supplementary methods and data-availability note. The online resource retains the fuller event record, the prospective roadmap and the regulatory-adoption, displacement and model-relevance datasets. The paper cites a fixed evidence snapshot while the public resource continues to evolve.
 
-- a compact **major transition milestones** figure derived from `events.json`;
-- a compact **prospective roadmap** figure derived from `prospective.json`;
-- a larger static supplementary chronology;
-- a link from the paper to the interactive, continuously updated evidence record;
-- a tagged/archive snapshot at manuscript submission so the evidentiary state used in the paper remains reproducible.
+- [Live interactive resource](https://alethicresearch.github.io/modern-synthesis-new-biology/)
+- [Evidence snapshot, 4 December 2026](https://github.com/alethicresearch/modern-synthesis-new-biology/tree/1ea5c8bfeb2e604a66bfa3da10fcdeff531d713d) — 67 observed/emerging event records, including 26 major milestones, and nine prospective milestones. The event ledger was updated December 4; the prospective ledger was updated October 1, and the separate analytical datasets were updated August 31. These are curated, potentially overlapping records, not a systematic census or rates of adoption.
 
 The roadmap can eventually support empirical questions the static chronology cannot answer, including whether commitment is accumulating faster than qualification/adoption, whether qualification infrastructure precedes adoption, how international convergence develops, and whether formal commitments translate into measurable displacement of animal studies.
 
